@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-container">
+        <h1>☀ Weather App</h1>
+        <p class="subtitle">Check the weather anywhere in the world</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+            <button id="searchBtn">Get Weather</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div class="weather-info" id="weatherInfo">
+            <h2 id="cityName">London</h2>
+            <p id="country"></p>
+
+            <img id="weatherIcon" src="" alt="Weather icon">
+
+            <h1 id="temperature">--°C</h1>
+            <h3 id="condition">Weather condition</h3>
+
+            <div class="details">
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3 id="feelsLike">--°C</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>☀️</span>
+                    <p>UV Index</p>
+                    <h3 id="uv">--</h3>
+                </div>
+            </div>
+
+            <p class="updated" id="updated"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
